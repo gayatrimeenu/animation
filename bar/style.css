@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+@keyframes zoom1 {
+    0% {
+        scaleY: 1;
+        height: 250px;
+    }
+
+    33.33% {
+        scaleY: 1.1;
+        height: 230px;
+    }
+
+    66.66% {
+        scaleY: 1;
+        height: 200px;
+    }
+
+    99.99% {
+        scaleY: 1.1;
+        height: 250px;
+    }
+
+}
+
+
+.main {
+    width: 600px;
+    height: 500px;
+    margin: 30px auto;
+    border: 0px solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.main>#orange {
+    width: 10px;
+    height: 250px;
+    background: orange;
+    transition: 2s;
+    animation: zoom1 1s 0s infinite linear;
+}
+
+.main>#lightblue {
+    width: 10px;
+    height: 250px;
+    background: lightblue;
+    transition: 2s;
+    animation: zoom1 1.5s 0s infinite linear;
+}
+
+.main>#yellow {
+    width: 10px;
+    height: 250px;
+    background: yellow;
+    transition: 2s;
+    animation: zoom1 2s 0s infinite linear;
+}
+
+.main>#green {
+    width: 10px;
+    height: 250px;
+    background: green;
+    transition: 2s;
+    animation: zoom1 2.5s 0s infinite linear;
+}

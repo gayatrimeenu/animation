@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes wave{
+    0%{
+        opacity: 0.2;
+        scale: 1.5;
+    }
+
+    50%{
+        opacity: 0.8;
+        scale: 1; 
+    }
+
+    100%{
+        opacity: 0.2;
+        scale: 1.2;
+    }
+}
+
+.btn{
+    width: 150px;
+    padding: 10px;
+    position: relative;
+    color: white;
+    font-size: 20px;
+    background-color: blueviolet;
+    text-align: center;
+    border: 0px solid black;
+    margin: 50px 400px;
+    border-radius: 25px;
+    
+}
+
+.wave1{
+    width: 150px;
+    padding: 22px;
+    position: absolute;
+    top: 50px;
+    left: 400px;
+    transition: 2s;
+    background:aquamarine;
+    opacity: 0;
+    border-radius: 25px;
+    animation: wave 1.5s 0s infinite linear;
+}
+
+/* .wave2{
+    width: 150px;
+    padding: 22px;
+    position: absolute;
+    top: 50px;
+    left: 400px;
+    transition: 1s;
+    background:pink;
+    opacity: 0;
+    border-radius: 25px;
+    animation: wave 2s 1s infinite linear;
+} */

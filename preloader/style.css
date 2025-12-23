@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@keyframes bounce {
+    
+    0% {
+
+        transform: translateY(0px) rotate(-95deg);
+        border-radius: 0px 0px 0px 30px;
+    }
+
+    100% {
+        transform: translateY(10px)  rotate(0deg);
+        border-radius: 0px 0px 0px 30px;
+    }
+}
+
+@keyframes rotate {
+    0% {
+       transform: scale(1 ,1);
+    }
+
+
+    75% {
+        transform: scale(1.2 ,1);
+     }
+
+    100% {
+        transform: scale(1 , 1);
+    }
+}
+
+
+div {
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+}
+
+.preloader {
+    width: 100px;
+    height: 100px;
+    background-color: gray;
+    transition: 0.5s;
+    animation: bounce 600ms 0s infinite linear;
+}
+
+.rotate_box {
+    width: 100px;
+    height: 10px;
+    border-radius: 50%;
+    transition: 0.5s;
+    background-color: #ccc;
+    animation: rotate 600ms 0s infinite linear;
+}
